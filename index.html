@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calcule su tiempo pa</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js"></script>
+</head>
+<body>
+ 
+  <header>
+    <h1>Calcule su tiempo mi papà</h1>
+    <p>Ingresa el tiempo de cada cronómetro y presiona Iniciar todos</p>
+  </header>
+ 
+  <div class="timers-grid" id="timersGrid">
+ 
+    <!-- Cronómetro 1 -->
+    <div class="timer-card" id="card0">
+      <div class="timer-label">Cronómetro 1</div>
+      <div class="input-row">
+        <input id="h0" type="number" min="0" max="23" value="0" placeholder="hh" />
+        <span>h</span>
+        <input id="m0" type="number" min="0" max="59" value="1" placeholder="mm" />
+        <span>m</span>
+        <input id="s0" type="number" min="0" max="59" value="0" placeholder="ss" />
+        <span>s</span>
+      </div>
+      <div class="display" id="disp0">00:00:00</div>
+      <div class="progress-track">
+        <div class="progress-fill" id="prog0"></div>
+      </div>
+      <span class="badge idle" id="badge0">En espera</span>
+    </div>
+ 
+    <!-- Cronómetro 2 -->
+    <div class="timer-card" id="card1">
+      <div class="timer-label">Cronómetro 2</div>
+      <div class="input-row">
+        <input id="h1" type="number" min="0" max="23" value="0" placeholder="hh" />
+        <span>h</span>
+        <input id="m1" type="number" min="0" max="59" value="2" placeholder="mm" />
+        <span>m</span>
+        <input id="s1" type="number" min="0" max="59" value="0" placeholder="ss" />
+        <span>s</span>
+      </div>
+      <div class="display" id="disp1">00:00:00</div>
+      <div class="progress-track">
+        <div class="progress-fill" id="prog1"></div>
+      </div>
+      <span class="badge idle" id="badge1">En espera</span>
+    </div>
+ 
+    <!-- Cronómetro 3 -->
+    <div class="timer-card" id="card2">
+      <div class="timer-label">Cronómetro 3</div>
+      <div class="input-row">
+        <input id="h2" type="number" min="0" max="23" value="0" placeholder="hh" />
+        <span>h</span>
+        <input id="m2" type="number" min="0" max="59" value="3" placeholder="mm" />
+        <span>m</span>
+        <input id="s2" type="number" min="0" max="59" value="0" placeholder="ss" />
+        <span>s</span>
+      </div>
+      <div class="display" id="disp2">00:00:00</div>
+      <div class="progress-track">
+        <div class="progress-fill" id="prog2"></div>
+      </div>
+      <span class="badge idle" id="badge2">En espera</span>
+    </div>
+ 
+  </div>
+ 
+  <div class="controls">
+    <button class="btn btn-play" onclick="startAll()">
+      <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+        <path d="M8 5v14l11-7z"/>
+      </svg>
+      Iniciar todos
+    </button>
+    <button class="btn btn-reset" onclick="resetAll()">
+      <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+        <path d="M17.65 6.35A7.96 7.96 0 0 0 12 4c-4.42 0-7.99 3.58-7.99 8s3.57 8 7.99 8c3.73 0 6.84-2.55 7.73-6h-2.08A5.99 5.99 0 0 1 12 18c-3.31 0-6-2.69-6-6s2.69-6 6-6c1.66 0 3.14.69 4.22 1.78L13 11h7V4l-2.35 2.35z"/>
+      </svg>
+      Reiniciar
+    </button>
+  </div>
+ 
+  <script src="timers.js"></script>
+</body>
+</html>
+ 
